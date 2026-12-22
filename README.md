@@ -135,3 +135,7 @@ so the single/update/delete requests work right after it. An "Error cases" folde
 ## AI usage note
 <Edit this before submitting: describe where AI tools helped (e.g. project scaffolding, debugging, README drafting)
 and confirm you understand every part of the code.>
+
+Author
+Bindhu Vempalla
+
